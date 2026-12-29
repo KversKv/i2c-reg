@@ -9,6 +9,8 @@ description: >-
   and CH341_Driver.rar.
   Triggers: I2C, IIC, register read, register write, reg dump, bitfield RMW,
   register diff, register poll, CH341驱动, 读寄存器, 写寄存器, 寄存器调试, I2C读写.
+metadata:
+  author: KversK
 ---
 
 # I2C Register Access Skill (`i2c-reg`)
